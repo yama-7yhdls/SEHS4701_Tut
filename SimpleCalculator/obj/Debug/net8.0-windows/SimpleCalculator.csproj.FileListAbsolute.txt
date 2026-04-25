@@ -1,0 +1,14 @@
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/bin/Debug/net8.0-windows/SimpleCalculator
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/bin/Debug/net8.0-windows/SimpleCalculator.deps.json
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/bin/Debug/net8.0-windows/SimpleCalculator.runtimeconfig.json
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/bin/Debug/net8.0-windows/SimpleCalculator.dll
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/bin/Debug/net8.0-windows/SimpleCalculator.pdb
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.AssemblyInfoInputs.cache
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.AssemblyInfo.cs
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.csproj.CoreCompileInputs.cache
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.dll
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/refint/SimpleCalculator.dll
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.pdb
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/SimpleCalculator.genruntimeconfig.cache
+/Users/yamalam/github/yama-7yhdls/SEHS4701_Tut/SimpleCalculator/obj/Debug/net8.0-windows/ref/SimpleCalculator.dll
